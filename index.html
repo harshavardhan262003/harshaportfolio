@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">&lt;/&gt; Developer</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="hello">Hi, I'm</span>
+      <h1>Jane Developer</h1>
+      <h3>Full Stack Web Developer</h3>
+      <p>
+        I create beautiful, functional, and user-friendly websites and
+        applications. Passionate about clean code and innovative solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn dark">View My Work</a>
+        <a href="#" class="btn outline"><i class="fa fa-download"></i> Download CV</a>
+      </div>
+
+      <div class="socials">
+        <i class="fab fa-github"></i>
+        <i class="fab fa-linkedin"></i>
+        <i class="fa fa-envelope"></i>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/hero.jpg" alt="Code Image">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+      <div class="about-text">
+        <h3>Crafting Digital Experiences</h3>
+        <p>
+          I'm a passionate web developer with over 5 years of experience in
+          building modern web applications. I specialize in React,
+          TypeScript, and Node.js, creating scalable and maintainable
+          solutions.
+        </p>
+        <p>
+          My journey started with curiosity about how the internet works.
+          Today, I’ve worked with startups, agencies, and built my own projects.
+        </p>
+        <p>
+          When I'm not coding, I explore new technologies, contribute to open
+          source, and share knowledge through blogs and tutorials.
+        </p>
+      </div>
+
+      <div class="about-image">
+        <img src="images/about.jpg" alt="Office">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills & Technologies</h2>
+    <p class="subtitle">Here are some technologies and tools I work with</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Frontend</h3>
+        <span>React</span>
+        <span>TypeScript</span>
+        <span>Next.js</span>
+        <span>Tailwind CSS</span>
+        <span>HTML/CSS</span>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="skill-card">
+        <h3>Backend</h3>
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>Python</span>
+        <span>PostgreSQL</span>
+        <span>MongoDB</span>
+        <span>REST APIs</span>
+      </div>
+
+      <div class="skill-card">
+        <h3>Tools & Others</h3>
+        <span>Git</span>
+        <span>Docker</span>
+        <span>AWS</span>
+        <span>Figma</span>
+        <span>Jest</span>
+        <span>CI/CD</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Featured Projects</h2>
+    <p class="subtitle">Some recent projects that showcase my work</p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="images/project1.jpg" alt="">
+        <h3>E-Commerce Platform</h3>
+        <p>
+          Full-stack e-commerce solution with payments, inventory,
+          and admin dashboard.
+        </p>
+        <div class="tags">
+          <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+        </div>
+        <div class="project-links">
+          <a href="#"><i class="fa fa-external-link"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/project2.jpg" alt="">
+        <h3>Task Management App</h3>
+        <p>
+          Collaborative app with real-time updates and analytics.
+        </p>
+        <div class="tags">
+          <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>WebSocket</span>
+        </div>
+        <div class="project-links">
+          <a href="#"><i class="fa fa-external-link"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/project3.jpg" alt="">
+        <h3>Portfolio Website Builder</h3>
+        <p>
+          Drag-and-drop builder for stunning portfolios without coding.
+        </p>
+        <div class="tags">
+          <span>React</span><span>Tailwind</span><span>Firebase</span><span>DnD</span>
+        </div>
+        <div class="project-links">
+          <a href="#"><i class="fa fa-external-link"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <p class="subtitle">Have a project in mind or want to collaborate?</p>
+
+    <div class="contact-container">
+      <form class="contact-form">
+        <h3>Send a Message</h3>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="your.email@example.com" required>
+        <textarea rows="5" placeholder="Your message..."></textarea>
+        <button type="submit" class="btn dark">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <div><i class="fa fa-envelope"></i> jane.developer@example.com</div>
+        <div><i class="fa fa-phone"></i> +1 (555) 123-4567</div>
+        <div><i class="fa fa-location-dot"></i> San Francisco, CA</div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
